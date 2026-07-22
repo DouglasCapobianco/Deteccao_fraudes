@@ -143,7 +143,9 @@ print(resultados)
 
 # melhor modelo
 melhor_modelo = max(resultados, key=resultados.get)
-print("O modelo mais eficiente foi:", melhor_modelo)
+
+{'Logistic Regression': 0.9300096802353676, 'Random Forest': 0.9799503472051687, 'XGBoost': 0.9613151811756654}
+O modelo mais eficiente foi: Random Forest
 
 
 
